@@ -5,5 +5,5 @@ internal class SequentialGuidGenerator(
 {
 	public Guid GetLifetimeId() => lifetimeId;
 
-	public Task<Guid> NewIdAsync(CancellationToken cancellationToken = default) => Task.FromResult(SequentialGuid.SequentialGuidGenerator.Instance.NewGuid());
+	public Task<Guid> NewIdAsync(CancellationToken cancellationToken = default) => Task.FromResult(SequentialGuid.GuidV7.NewGuid());
 }
