@@ -1,5 +1,7 @@
 # ghlearning-lifetimes
 
+[![.NET](https://github.com/gordon-hung/ghlearning-lifetimes/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-lifetimes/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-lifetimes/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-lifetimes)
+
 **English** | [繁體中文](README.zh-TW.md)
 
 A Web API that makes the three **dependency injection service lifetimes** of ASP.NET Core visible. Each service gets a random `lifetimeId` (`Guid`) when the container creates it, and `TodolistController` logs the IDs on every request, so you can see which instances are reused and which are new.
@@ -28,7 +30,7 @@ The repository uses `AddDbContextFactory<SampleContext>` with MySQL (`Microting.
 | `GHLearning.Lifetimes.Repositories` | `TodolistRepository`, EF Core `SampleContext` |
 | `GHLearning.Lifetimes.Migrations` | EF Core migrations (`InitialCreate`) |
 | `GHLearning.Lifetimes.ApiService` | `TodolistController`, `Program.cs` |
-| `test/*` | Integration, repository and service tests |
+| `test/*` | Integration, migration, repository and service tests |
 
 ## Endpoints
 
@@ -52,6 +54,8 @@ dotnet build
 dotnet test
 dotnet run --project src/GHLearning.Lifetimes.ApiService
 ```
+
+No MySQL server is needed: the tests use the EF Core in-memory provider and substitutes.
 
 ## For AI agents
 

@@ -23,6 +23,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.Lifetimes.Servic
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.Lifetimes.IntegrationTests", "test\GHLearning.Lifetimes.IntegrationTests\GHLearning.Lifetimes.IntegrationTests.csproj", "{93ECC004-6FF4-4980-A9C9-81251B866DE4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.Lifetimes.MigrationsTests", "test\GHLearning.Lifetimes.MigrationsTests\GHLearning.Lifetimes.MigrationsTests.csproj", "{156F8556-0D0A-44FA-9D58-932DB899FDAE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -61,6 +63,10 @@ Global
 		{93ECC004-6FF4-4980-A9C9-81251B866DE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{93ECC004-6FF4-4980-A9C9-81251B866DE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{93ECC004-6FF4-4980-A9C9-81251B866DE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{156F8556-0D0A-44FA-9D58-932DB899FDAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{156F8556-0D0A-44FA-9D58-932DB899FDAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{156F8556-0D0A-44FA-9D58-932DB899FDAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{156F8556-0D0A-44FA-9D58-932DB899FDAE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -74,6 +80,7 @@ Global
 		{3DD23F82-72C2-4312-AD3D-9E536E6FAD91} = {43F2EA3A-C4DF-477D-995E-4FFE789CB8C3}
 		{ADB7881E-95A9-47B8-A15B-F2567A99D220} = {43F2EA3A-C4DF-477D-995E-4FFE789CB8C3}
 		{93ECC004-6FF4-4980-A9C9-81251B866DE4} = {43F2EA3A-C4DF-477D-995E-4FFE789CB8C3}
+		{156F8556-0D0A-44FA-9D58-932DB899FDAE} = {43F2EA3A-C4DF-477D-995E-4FFE789CB8C3}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {CDA4BFB8-89F9-41ED-9D68-21B9A1E58077}

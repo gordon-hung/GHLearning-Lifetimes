@@ -1,5 +1,7 @@
 # ghlearning-lifetimes
 
+[![.NET](https://github.com/gordon-hung/ghlearning-lifetimes/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-lifetimes/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-lifetimes/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-lifetimes)
+
 [English](README.md) | **繁體中文**
 
 讓 ASP.NET Core 三種 **相依性注入服務生命週期** 一目了然的 Web API。容器建立每個服務時會給它一個隨機的 `lifetimeId`（`Guid`），`TodolistController` 在每次請求時記錄這些 ID，讓您看到哪些執行個體被重複使用、哪些是新建的。
@@ -28,7 +30,7 @@ Repository 使用 `AddDbContextFactory<SampleContext>` 搭配 MySQL（`Microting
 | `GHLearning.Lifetimes.Repositories` | `TodolistRepository`、EF Core `SampleContext` |
 | `GHLearning.Lifetimes.Migrations` | EF Core migrations（`InitialCreate`） |
 | `GHLearning.Lifetimes.ApiService` | `TodolistController`、`Program.cs` |
-| `test/*` | 整合、repository 與服務測試 |
+| `test/*` | 整合、migration、repository 與服務測試 |
 
 ## 端點
 
@@ -52,6 +54,8 @@ dotnet build
 dotnet test
 dotnet run --project src/GHLearning.Lifetimes.ApiService
 ```
+
+不需要 MySQL 伺服器：測試使用 EF Core in-memory provider 與替身。
 
 ## 給 AI agent
 

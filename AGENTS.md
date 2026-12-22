@@ -26,6 +26,7 @@ The README explains what this sample demonstrates, how it is organised and how t
   - `src/GHLearning.Lifetimes.Repositories/GHLearning.Lifetimes.Repositories.csproj` (library/app)
   - `src/GHLearning.Lifetimes.Services/GHLearning.Lifetimes.Services.csproj` (library/app)
   - `test/GHLearning.Lifetimes.IntegrationTests/GHLearning.Lifetimes.IntegrationTests.csproj` (tests)
+  - `test/GHLearning.Lifetimes.MigrationsTests/GHLearning.Lifetimes.MigrationsTests.csproj` (tests)
   - `test/GHLearning.Lifetimes.RepositoriesTests/GHLearning.Lifetimes.RepositoriesTests.csproj` (tests)
   - `test/GHLearning.Lifetimes.ServicesTests/GHLearning.Lifetimes.ServicesTests.csproj` (tests)
 
@@ -37,7 +38,9 @@ dotnet build
 dotnet test
 ```
 
-CI runs on GitHub Actions: `.github/workflows/dotnet.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
+Tests must stay isolated: never connect to a real MySQL server or any other external service. Replace clients with substitutes or in-memory implementations. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
+
+CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/dotnet.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions
 
