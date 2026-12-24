@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GHLearning.LifetimesSample.Core\GHLearning.LifetimesSample.Core.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-lifetimes**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-lifetimes-sample**.
 
 ## Read the README first
 
@@ -15,20 +15,20 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-lifetimes`
-- Solution: `GHLearning.Lifetimes.sln`
+- GitHub: `gordon-hung/ghlearning-lifetimes-sample`
+- Solution: `GHLearning.LifetimesSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.Lifetimes.ApiService/GHLearning.Lifetimes.ApiService.csproj` (web)
-  - `src/GHLearning.Lifetimes.Core/GHLearning.Lifetimes.Core.csproj` (library/app)
-  - `src/GHLearning.Lifetimes.Migrations/GHLearning.Lifetimes.Migrations.csproj` (library/app)
-  - `src/GHLearning.Lifetimes.Repositories/GHLearning.Lifetimes.Repositories.csproj` (library/app)
-  - `src/GHLearning.Lifetimes.Services/GHLearning.Lifetimes.Services.csproj` (library/app)
-  - `test/GHLearning.Lifetimes.IntegrationTests/GHLearning.Lifetimes.IntegrationTests.csproj` (tests)
-  - `test/GHLearning.Lifetimes.MigrationsTests/GHLearning.Lifetimes.MigrationsTests.csproj` (tests)
-  - `test/GHLearning.Lifetimes.RepositoriesTests/GHLearning.Lifetimes.RepositoriesTests.csproj` (tests)
-  - `test/GHLearning.Lifetimes.ServicesTests/GHLearning.Lifetimes.ServicesTests.csproj` (tests)
+  - `src/GHLearning.LifetimesSample.ApiService/GHLearning.LifetimesSample.ApiService.csproj` (web)
+  - `src/GHLearning.LifetimesSample.Core/GHLearning.LifetimesSample.Core.csproj` (library/app)
+  - `src/GHLearning.LifetimesSample.Migrations/GHLearning.LifetimesSample.Migrations.csproj` (library/app)
+  - `src/GHLearning.LifetimesSample.Repositories/GHLearning.LifetimesSample.Repositories.csproj` (library/app)
+  - `src/GHLearning.LifetimesSample.Services/GHLearning.LifetimesSample.Services.csproj` (library/app)
+  - `test/GHLearning.LifetimesSample.IntegrationTests/GHLearning.LifetimesSample.IntegrationTests.csproj` (tests)
+  - `test/GHLearning.LifetimesSample.MigrationsTests/GHLearning.LifetimesSample.MigrationsTests.csproj` (tests)
+  - `test/GHLearning.LifetimesSample.RepositoriesTests/GHLearning.LifetimesSample.RepositoriesTests.csproj` (tests)
+  - `test/GHLearning.LifetimesSample.ServicesTests/GHLearning.LifetimesSample.ServicesTests.csproj` (tests)
 
 ## Build and test
 

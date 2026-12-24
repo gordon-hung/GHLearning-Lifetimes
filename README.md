@@ -1,6 +1,6 @@
-# ghlearning-lifetimes
+# ghlearning-lifetimes-sample
 
-[![.NET](https://github.com/gordon-hung/ghlearning-lifetimes/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-lifetimes/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-lifetimes/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-lifetimes)
+[![.NET](https://github.com/gordon-hung/ghlearning-lifetimes-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-lifetimes-sample/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-lifetimes-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-lifetimes-sample)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -10,9 +10,9 @@ A Web API that makes the three **dependency injection service lifetimes** of ASP
 
 | Lifetime | Service | Registered in | Behaviour you will see in the log |
 |---|---|---|---|
-| `AddSingleton` | `ISequentialGuidGenerator` | `GHLearning.Lifetimes.Core` | Same ID for every request for the lifetime of the app |
-| `AddScoped` | `ITodolistService` | `GHLearning.Lifetimes.Services` | New ID per request, shared within that request |
-| `AddTransient` | `ITodolistRepository` | `GHLearning.Lifetimes.Repositories` | New ID every time it is resolved - the controller's instance and the one injected into `TodolistService` differ |
+| `AddSingleton` | `ISequentialGuidGenerator` | `GHLearning.LifetimesSample.Core` | Same ID for every request for the lifetime of the app |
+| `AddScoped` | `ITodolistService` | `GHLearning.LifetimesSample.Services` | New ID per request, shared within that request |
+| `AddTransient` | `ITodolistRepository` | `GHLearning.LifetimesSample.Repositories` | New ID every time it is resolved - the controller's instance and the one injected into `TodolistService` differ |
 
 ```csharp
 services.AddScoped<ITodolistService>(sp =>
@@ -25,11 +25,11 @@ The repository uses `AddDbContextFactory<SampleContext>` with MySQL (`Microting.
 
 | Project | Responsibility |
 |---|---|
-| `GHLearning.Lifetimes.Core` | Interfaces, models, `SequentialGuidGenerator` |
-| `GHLearning.Lifetimes.Services` | `TodolistService` |
-| `GHLearning.Lifetimes.Repositories` | `TodolistRepository`, EF Core `SampleContext` |
-| `GHLearning.Lifetimes.Migrations` | EF Core migrations (`InitialCreate`) |
-| `GHLearning.Lifetimes.ApiService` | `TodolistController`, `Program.cs` |
+| `GHLearning.LifetimesSample.Core` | Interfaces, models, `SequentialGuidGenerator` |
+| `GHLearning.LifetimesSample.Services` | `TodolistService` |
+| `GHLearning.LifetimesSample.Repositories` | `TodolistRepository`, EF Core `SampleContext` |
+| `GHLearning.LifetimesSample.Migrations` | EF Core migrations (`InitialCreate`) |
+| `GHLearning.LifetimesSample.ApiService` | `TodolistController`, `Program.cs` |
 | `test/*` | Integration, migration, repository and service tests |
 
 ## Endpoints
@@ -52,7 +52,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and MySQL (c
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.Lifetimes.ApiService
+dotnet run --project src/GHLearning.LifetimesSample.ApiService
 ```
 
 No MySQL server is needed: the tests use the EF Core in-memory provider and substitutes.

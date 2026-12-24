@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Microting.EntityFrameworkCore.MySql" Version="11.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GHLearning.LifetimesSample.Core\GHLearning.LifetimesSample.Core.csproj" />
+  </ItemGroup>
+
+</Project>
